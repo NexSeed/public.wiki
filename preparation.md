@@ -3,27 +3,27 @@
 **必ず渡航前にこれら全てをダウンロード＆インストールし、起動できることを確認**してください。
 
 * **アカウント**
-    * Googleアカウント
-    * Facebookアカウント
+    * [ ] Googleアカウント
+    * [ ] Facebookアカウント
 * **ブラウザ**
-    * Chrome
+    * [ ] Chrome
 * **開発ツール**
-    * Sublime Text 3
-    * XAMPP
-    * FileZilla
-    * SourceTree
-    * iTerm2（Mac専用）
-    * Tera Term（Windows専用）
-    * VirtualBox
-    * Vagrant
-    * Vagrant Boxファイル
-    * MySQL Workbench
-    * Xcode（Mac専用）
+    * [ ] Sublime Text 3
+    * [ ] XAMPP
+    * [ ] FileZilla
+    * [ ] SourceTree
+    * [ ] iTerm2（Mac専用）
+    * [ ] Tera Term（Windows専用）
+    * [ ] VirtualBox
+    * [ ] Vagrant
+    * [ ] Vagrant Boxファイル
+    * [ ] MySQL Workbench
+    * [ ] Xcode（Mac専用）
 * **その他**
-    * Kobito
-    * Alfred（Mac専用）
-    * Karabiner（Mac専用）
-    * Dash（Mac専用）
+    * [ ] Kobito
+    * [ ] Alfred（Mac専用）
+    * [ ] Karabiner（Mac専用）
+    * [ ] Dash（Mac専用）
 
 ### 注意事項
 * フィリピンのインターネット環境は、日本に比べるとどうしても安定性に欠けます。  
