@@ -5,6 +5,7 @@
 * **アカウント**
     * [ ] Googleアカウント
     * [ ] Facebookアカウント
+    * [ ] Apple IDアカウント（Mac専用）
 * **ブラウザ**
     * [ ] Chrome
 * **開発ツール**
@@ -38,6 +39,8 @@
 
 
 ## アカウント
+各アカウントのログインIDとパスワードは、忘れないようにメモしておきましょう。
+
 ### ▼ Googleアカウント
 ![img](images/preparation_1.png)
 
@@ -54,6 +57,13 @@
 
 [＞ Facebookアカウントの作成（公式サイト）](https://www.facebook.com/)
 
+### ▼Apple IDアカウント（Mac専用）
+![img](images/preparation_18.png)
+
+iOS開発ではApple IDが必要なため、パスワードがわかっているApple IDを作成しておいてください。  
+Apple IDを既にお持ちでも、パスワードがわからないとサービスの利用ができないため、忘れてしまった人は[パスワードを再発行](https://support.apple.com/ja-jp/HT201487)するか新規でアカウントを作成してください。
+
+[＞ Apple IDアカウントの作成（公式サイト）](https://support.apple.com/ja-jp/HT203993)
 
 ## ブラウザ
 ### ▼ Chrome
