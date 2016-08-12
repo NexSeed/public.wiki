@@ -6,6 +6,8 @@
     * [ ] Googleアカウント
     * [ ] Facebookアカウント
     * [ ] Apple IDアカウント（Mac専用）
+* **OS**
+    * [ ] El Capitan(Mac専用)
 * **ブラウザ**
     * [ ] Chrome
 * **開発ツール**
@@ -64,6 +66,12 @@ iOS開発ではApple IDが必要なため、パスワードがわかっている
 Apple IDを既にお持ちでも、パスワードがわからないとサービスの利用ができないため、忘れてしまった人は[パスワードを再発行](https://support.apple.com/ja-jp/HT201487)するか新規でアカウントを作成してください。
 
 [＞ Apple IDアカウントの作成（公式サイト）](https://support.apple.com/ja-jp/HT203993)
+
+## OS
+### ▼ El Capitan
+
+Xcode 7.3系のバージョンをインストールするため、iOSコースを受講される方は必ずインストールしておいてください。
+[＞ El Capitanのダウンロード（公式サイト）](http://www.apple.com/jp/osx/)
 
 ## ブラウザ
 ### ▼ Chrome
