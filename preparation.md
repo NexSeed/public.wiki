@@ -72,6 +72,7 @@ Apple IDを既にお持ちでも、パスワードがわからないとサービ
 ![img](images/el_capitan.png)
 
 Xcode 7.3系のバージョンをインストールするため、iOSコースを受講される方は必ずインストールしておいてください。
+
 [＞ El Capitanのダウンロード（公式サイト）](http://www.apple.com/jp/osx/)
 
 ## ブラウザ
