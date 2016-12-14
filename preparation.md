@@ -26,7 +26,6 @@
     * [ ] Kobito
     * [ ] Alfred（Mac専用）
     * [ ] Karabiner（Mac専用）
-    * [ ] Dash（Mac専用）
 
 ### 注意事項
 * セブ島のインターネット環境は、日本に比べるとどうしても安定性に欠けます。  
@@ -266,17 +265,6 @@ Karabinerは、キーボード操作のスピードをより細く設定でき�
 3. インストールが完了したら、Karabinerが起動することを確認してください。
 
 [＞ Karabinerのダウンロード（公式サイト）](https://pqrs.org/osx/karabiner/index.html.ja)
-
-### ▼ Dash（Mac専用）
-![img](images/preparation_17.png)
-
-Dashは150以上の言語のドキュメントをオフラインで見ることのできるツールです。  
-また、何回も使うような文章を登録しておくこともできます。（スニペット機能）
-
-1. App StoreからDashをダウンロードしてインストールします。
-2. インストールが完了したら、Dashが起動することを確認してください。
-
-[＞ Dashのダウンロード（App Storeへ移動してください）](https://itunes.apple.com/jp/app/dash-3-api-docs-snippets/id449589707)
 
 - - -
 
