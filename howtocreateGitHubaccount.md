@@ -9,7 +9,7 @@ GitHubでは、Gitでバージョン管理されたファイルをインター�
 # GitHubアカウント登録
 それでは早速、GitHubアカウントを作成していきましょう！  
 
-1. [GitHub公式ページ]()にアクセスし、以下を入力して「Sign up for GitHub」ボタンをクリックします。
+1. [GitHub公式ページ](https://github.com)にアクセスし、以下を入力して「Sign up for GitHub」ボタンをクリックします。
     * Pick a username（GitHubで使用するアカウントID）
     * Your Email（メールアドレス）
     * Create a password（パスワード）
