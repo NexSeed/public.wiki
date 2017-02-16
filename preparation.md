@@ -7,7 +7,8 @@
     * [ ] Facebookアカウント
     * [ ] Apple IDアカウント（Mac専用）
 * **OS**
-    * [ ] El Capitan(Mac専用)
+    * [ ] El Capitan以上(Mac専用)
+    * [ ] Windows10以上(Windows専用)
 * **ブラウザ**
     * [ ] Chrome
 * **開発ツール**
