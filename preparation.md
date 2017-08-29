@@ -8,7 +8,7 @@
     * [ ] Apple IDアカウント（Mac専用）
 * **OS**
     * [ ] El Capitan以上(Mac専用)
-    * [ ] Windows10以上(Windows専用)
+    * [ ] Windows10　Pro以上(Windows専用　*Windows10 Homeですと4week以降の授業を受講できません)
 * **ブラウザ**
     * [ ] Chrome
 * **開発ツール**
