@@ -7,7 +7,7 @@
     * [ ] Facebookアカウント
     * [ ] Apple IDアカウント（Mac専用）
 * **OS**
-    * [ ] El Capitan以上(Mac専用)*メモリ8GBを推奨しています。　４GBですと授業中スムーズに動作確認ができない可能性があります。
+    * [ ] El Capitan以上(Mac専用)*メモリ8GBを推奨しています。4GBですと授業中スムーズに動作確認ができない可能性があります。
     * [ ] Windows10　Pro以上(Windows専用　*Windows10 Homeですと4week以降の授業を受講できません)
 * **ブラウザ**
     * [ ] Chrome
