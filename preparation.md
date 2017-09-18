@@ -7,7 +7,7 @@
     * [ ] Facebookアカウント
     * [ ] Apple IDアカウント（Mac専用）
 * **OS**
-    * [ ] El Capitan以上(Mac専用)
+    * [ ] El Capitan以上(Mac専用)*メモリ8GBを推奨しています。　４GBですと授業中スムーズに動作確認ができない可能性があります。
     * [ ] Windows10　Pro以上(Windows専用　*Windows10 Homeですと4week以降の授業を受講できません)
 * **ブラウザ**
     * [ ] Chrome
@@ -68,6 +68,7 @@ Apple IDを既にお持ちでも、パスワードがわからないとサービ
 ![img](images/el_capitan.png)
 
 Xcode 7.3系のバージョンをインストールするため、iOSコースを受講される方は必ずインストールしておいてください。
+※El Capitan以上のOSであれば大丈夫です
 
 [＞ El Capitanのダウンロード（公式サイト）](http://www.apple.com/jp/osx/)
 
